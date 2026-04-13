@@ -7,6 +7,5 @@
 
 1. Install dependencies:
    `npm install`
-2. Set the `Local_API_KEY` in [.env.local](.env.local) to your Local API key
-3. Run the app:
+2. Run the app:
    `npm run dev`
